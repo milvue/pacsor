@@ -23,6 +23,7 @@ PACSOR is an advanced Docker-based DICOM SCP/SCU application designed for effici
 | 2026-10-23 | 2.11.2  | Optionally keep input modality for secondary captures outputs                                   | a49ba44e   |
 | 2026-10-28 | 2.11.3  | Prevent infinite study relaunches                                                               | 23e2b606   |
 | 2026-11-02 | 3.0.0   | Remote administration: relaunch, callback replay, core enable/disable, purge, HL7 config update <br> Pseudonymization of identifying tags before upload <br> Throttled reception <br> HL7 return of the validated report and HL7 correction messages <br> A RIS rejection (NACK) is reported as an error <br> Non-ASCII patient names reach the RIS intact | efb943ed   |
+| 2026-12-03 | 3.1.0   | DICOM TLS on the receive and send links <br> Several sites: each study's results are returned to the PACS of the site that sent it (conf/sites.yaml, conf/return_pacs.yaml) <br> Core and HL7 logs sent to Azure, GCP or both | 05bd93fd   |
 
 ## Prerequisites
 
