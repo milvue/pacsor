@@ -8,7 +8,7 @@ MAIN_TITLE="SmartTrauma Gateway Deployment Configuration Tool v$SCRIPT_VERSION"
 GLOBAL_PRODUCT="smarttrauma"
 
 # Default values
-VERSION_NAME="latest"
+VERSION_NAME="v3.1.0"
 INTEGRATOR_URL="http://integrator:8080"
 USE_SIGNED_URL="false"
 SENDER_CALLBACKS_URL="http://storescu:8000"

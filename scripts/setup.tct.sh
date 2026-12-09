@@ -8,7 +8,7 @@ MAIN_TITLE="TechCare Trauma Gateway Deployment Configuration Tool v$SCRIPT_VERSI
 GLOBAL_PRODUCT="tct"
 
 # Default values
-VERSION_NAME="latest"
+VERSION_NAME="v3.1.0"
 INTEGRATOR_URL="https://tctus.predict.milvue.com"
 USE_SIGNED_URL="false"
 SENDER_CALLBACKS_URL="http://storescu:8000"
