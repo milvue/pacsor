@@ -7,7 +7,7 @@ SCRIPT_VERSION="2.0"
 MAIN_TITLE="Milvue Suite Gateway Deployment Configuration Tool v$SCRIPT_VERSION"
 
 # Default values
-VERSION_NAME="latest"
+VERSION_NAME="v3.1.0"
 INTEGRATOR_URL="https://predict.milvue.com"
 USE_SIGNED_URL="true"
 SENDER_CALLBACKS_URL="http://storescu:8000"
