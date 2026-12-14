@@ -23,7 +23,7 @@ ISLOCALOR=true
 # core1: TechCare Metrics Canada localor, run alongside the Smart Trauma one
 INTEGRATOR_URL_1="http://metrics-integrator:8080"
 CLIENT_TOKEN_1="00000032-d366-45e2-844a-50576bab3f72"
-INF_COMM_1="smartxpert"
+INF_COMM_1="measurement"
 
 # values to be set
 CLIENT_NAME=""
