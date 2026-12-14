@@ -11,6 +11,9 @@ include:
     # Network for localor
     #- override/compose.localor.pacsor.yaml
 
+    # Network for the TechCare Metrics Canada localor run alongside the Smart Trauma one (core1)
+    #- override/compose.localor.metrics.pacsor.yaml
+
     # Multi-scu
     #- pacsor/compose.multi-scu.pacsor.yaml
 
