@@ -1,0 +1,10 @@
+services:
+  core1:
+    networks:
+      - pacsor
+      - milvue-metrics-net
+
+networks:
+  milvue-metrics-net:
+    name: milvue-metrics-net
+    external: true

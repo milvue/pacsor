@@ -42,8 +42,12 @@ PACSOR is an advanced Docker-based DICOM SCP/SCU application designed for effici
    ```
 
 2. To configure a specific product, execute its corresponding setup script.
-   For Milvue Suite, run `setup.sh`.
-   For Product2, run `.setup.smarttrauma.sh`.
+   - Milvue Suite: `setup.sh`.
+   - TechCare Trauma: `setup.tct.sh`.
+   - Smart Trauma (on-premise, localor): `setup.smarttrauma.sh`.
+   - TechCare Metrics Canada (on-premise, localor): `setup.metrics.sh`.
+   - Smart Trauma and TechCare Metrics Canada on the same machine: `setup.smarttrauma+metrics.sh`. `core` sends to the Smart Trauma localor, `core1` to the TechCare Metrics Canada one at `http://metrics-integrator:8080`, on the `milvue-metrics-net` network. Enable 'Alongside Smart Trauma' in the TechCare Metrics Canada localor setup, and start both localors before PACSOR.
+
    The scripts follow a similar process: they generate a new environment and a compose file. The main distinction lies in the available environments for each product.
 
    In each case, the script will prompt you for the necessary settings and create a new `.env.xxx` file in the `env-files` directory, then it will create a symbolic link to this newly created `.env.xxx` file in the root directory.

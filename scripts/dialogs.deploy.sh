@@ -15,6 +15,12 @@ function display_config(){
     msg+="    Client token: $CLIENT_TOKEN\n"
     msg+="    Use signed URL: $USE_SIGNED_URL\n"
     msg+="    Used dicom filters: $DICOM_FILTERS\n"
+    if [ -n "$INTEGRATOR_URL_1" ]; then
+        msg+="  core1 settings:\n"
+        msg+="    URL: $INTEGRATOR_URL_1\n"
+        msg+="    Client token: $CLIENT_TOKEN_1\n"
+        msg+="    Inference commands: $INF_COMM_1\n"
+    fi
     msg+="  PACS settings:\n"
     msg+="    pacs_aet: $PACS_AET\n"
     msg+="    pacs_ip: $PACS_IP\n"
@@ -77,7 +83,7 @@ function ask_env_url() {
     declare -a options=()
 
     case "$product" in
-        "smarttrauma")
+        "smarttrauma"|"metrics"|"smarttrauma+metrics")
             urls=(
                 ["localor"]="http://integrator:8080"
                 ["other"]="other"
